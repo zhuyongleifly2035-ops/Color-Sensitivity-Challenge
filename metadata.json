@@ -1,0 +1,5 @@
+{
+  "name": "ColorChallenge",
+  "description": "Color Sensitivity Challenge — A web-based game designed for art students. Spot the one subtly different color among a 5×5 grid of nearly identical hues! Difficulty increases with each correct answer. Track your score and time in real-time, and learn through visual explanations of color differences. Sharpen your eye for color, one pixel at a time.",
+  "requestFramePermissions": []
+}
